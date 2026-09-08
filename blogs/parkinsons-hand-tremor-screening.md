@@ -79,6 +79,9 @@ We built a **wrist-worn device on the MYOSA kit** that measures hand acceleratio
 <div class="youtube-embed">
   <iframe src="https://www.youtube.com/embed/39k_cIQAnHw"></iframe>
 </div>
+<div class="youtube-embed">
+  <iframe src="https://www.youtube.com/embed/mxHLVJYuHKA"></iframe>
+</div>
 
 ---
 
