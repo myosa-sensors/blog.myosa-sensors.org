@@ -140,6 +140,8 @@ const blogs = [
   "blogs/tu-ankaja6.md",
   "blogs/agrisense-myosa.md",
   "blogs/myosa-crashguard.md",
+  "blogs/fieldguard.md",
+  "blogs/diabcare.md",
    "blogs/sitx.md"
 ];
 
