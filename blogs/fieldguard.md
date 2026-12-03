@@ -1,5 +1,4 @@
-\---
-
+---
 publishDate: 2026-12-03T00:00:00Z
 title: FieldGuard - Wearable Heat-Stress Risk Awareness for Agricultural Workers
 excerpt: A forearm-worn wearable built only from MYOSA Mini kit parts that fuses activity, temperature and sunlight exposure into a transparent Low / Medium / High risk level with on-device OLED and buzzer alerts and a supervisor app.
@@ -14,8 +13,7 @@ tags:
 * TinyML
 * IoT
 * Agriculture
-
-\---
+---
 
 # FieldGuard: Wearable Heat-Stress Risk Awareness for Agricultural Workers
 
@@ -68,7 +66,7 @@ Source repository: [https://github.com/IEEE-SIGHT-E-JUST-SBAG/FieldGuard-MYOSA-7
 ### **Images**
 
 <p align="center">
-<img src="/assets/images/FieldGuard/fieldguard-hardware.jpg" width="800"><br/>
+<img src="/assets/images/FieldGuard/fieldguard-cover.jpg" width="800"><br/>
 <i>MYOSA ESP32, MPU6050, BMP180, APDS9960, OLED, buzzer and Li-Po in the 3D-printed enclosure</i>
 </p>
 
